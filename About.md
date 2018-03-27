@@ -1,0 +1,1 @@
+The CenTex GIS website is built using the Jekyll static site generator. The theme is called Basically Basic and was developed by Michael Rose / mmistakes. The site is hosted directly from this GitHub repo and includes a CNAME file in the root directory for the custom domain centexgis.com.
